@@ -13,10 +13,14 @@
 2. 사용한 라이브러리
 - AOS 2.3.1
 CSS: https://unpkg.com/aos@2.3.1/dist/aos.css
-JS:  https://unpkg.com/aos@2.3.1/dist/aos.js
+JS: https://unpkg.com/aos@2.3.1/dist/aos.js
  
 3. 참고 사이트
 - 웹 프로그래밍 강의자료
+- W3Schools: https://www.w3schools.com/ 
+CSS flex-wrap:
+https://www.w3schools.com/cssref/css3_pr_flex-wrap.php
+
 
 [이미지 출처]
 - Hero 배경 이미지, About 이미지: 본인 촬영 사진
@@ -25,9 +29,9 @@ https://www.pngwing.com/ko
  
 4. 배포 주소 (가산점)
 - 닷홈 배포 주소:
-https://krim05.dothome.co.kr
+https://krim05.dothome.co.kr/
 - 깃허브 페이지 배포 주소:
-https://krim05-bot.github.io/portfolio
+https://krim05-bot.github.io/portfolio/
  
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude, Gemini, Copilot 등)를 사용하지 않고 직접 작성했습니다.
