@@ -24,13 +24,13 @@ https://www.w3schools.com/cssref/css3_pr_flex-wrap.php
 
 [이미지 출처]
 - Hero 배경 이미지, About 이미지: 본인 촬영 사진
-- 그 외 이미: PNGWing
+- 그 외 이미지: PNGWing
 https://www.pngwing.com/ko
  
 4. 배포 주소 (가산점)
 - 닷홈 배포 주소:
 https://krim05.dothome.co.kr/
-- 깃허브 페이지 배포 주소:
+- GitHub Pages 배포 주소:
 https://krim05-bot.github.io/portfolio/
  
 [AI 사용 서약]
