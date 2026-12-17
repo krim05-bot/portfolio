@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김규림의 포트폴리오</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header id="header">
+            <nav class="nav">
+                <a class="logo" href="#hero">Kim Gyurim</a>
+                <button class="hamburger" id="hamburger-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="menu-group">
+                    <ul class="menu" id="menu">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <button id="mode">
+                        🌙
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero">
+                <div class="name">김규림의<br> 포트폴리오 입니다.</div><br>
+                <div class="introline">새로운 기술을 배우고 적용하는 과정과 새로운 디자인을 고민하는 것을 좋아합니다.</div>
+            </section>
+            <section id="about" data-aos="fade-up">
+                <div class="section-title">ABOUT ME</div>
+                <div class="section-content"> 
+                    <img class="profile-img" src="./images/profile.png" alt="profile">
+                    <div class="profile-introbox">
+                        <div class="profile-name">김규림</div>
+                        <div class="profile-major">소프트웨어 전공</div>
+                        <div class="profile-intro">
+                        안녕하세요. 삼육대학교 재학생 김규림입니다.<br>
+                        고등학교 시절 정보 선생님을 만나 코딩에 관심을 갖게 되었고, 코딩 동아리 활동을 계기로 IT 분야를 진로로 생각하게 되었습니다.<br>
+                        현재 대학에서 소프트웨어를 전공하며 C언어, Java 등 다양한 프로그래밍 언어와 데이터베이스, 자료구조, 웹 기술을 배우고 있습니다.<br>
+                        새로운 기술을 배우고 직접 적용해 보는 것을 좋아하며, 개발과 디자인 분야에 관심을 가지고 경험을 쌓아가고 있습니다.<br><br>
+                        저의 강점은 꼼꼼하게 확인하고 세심하게 작업하는 점과 필요한 상황에서 주변 사람들과 소통하며 해결 방법을 찾아가는 점입니다.<br>
+                        또한 손재주가 있어 무언가를 직접 만들고 꾸미는 활동에도 흥미가 있습니다.<br>
+                        프로젝트를 진행할 때 세심하게 작은 부분까지 고민하며 완성도를 높이려고 노력하고, 새로운 아이디어와 디자인을 적용하는 편입니다.<br><br>
+                        반면 낯가림이나 발표 울렁증 등을 보완하기 위해 작은 목표부터 실천하고,<br>
+                        꼼꼼함과 소통 능력을 바탕으로 다양한 경험을 통해 자신감을 키우며 성장해 나가려 합니다.
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-detailbox">
+                    <div class="profile-interest">
+                        <div class="profile-name d">관심 분야</div>
+                        <ul>
+                            <li>웹 프론트엔드 개발</li>
+                            <li>UI/UX 디자인</li>
+                            <li>AI 서비스 (LLM) 개발</li>
+                            <li>웹&디지털 디자인</li>
+                            <li>일본어 및 영어 학습(JLPT, TOEIC)</li>
+                        </ul>
+                    </div>
+                    <div class="profile-goal">
+                        <div class="profile-name d">목표</div>
+                        <p>→ AI 분야 전문가 되기</p>
+                        <p>→ IT 분야에 취업하기</p>
+                        <p>→ 끊임없이 공부하기</p>
+                        <p>→ 실무 경험을 쌓기</p>
+                        <p>→ 나만의 앱 개발해보기</p>
+                    </div>
+                </div>
+            </section>
+            <section id="skills" data-aos="fade-up">
+                <div class="section-title" >SKILLS</div>
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="languages">언어</button>
+                    <button class="tab-btn" data-tab="web">웹 기술</button>
+                    <button class="tab-btn" data-tab="tools">도구</button>
+                </div>
+                <div class="skills-content"> 
+                    <section class="panel active" id="languages">
+                        <div class="card-title">LANGUAGES</div>
+                        <div class="card-sort4">
+                            <div class="card">
+                                <img src="./images/python_logo.png" alt="python">
+                                <p>Python</p>
+                            </div>
+                                <div class="card">
+                                <img src="./images/c_logo.png" alt="c">
+                                <p>C</p>
+                            </div>
+                            <div class="card">
+                                <img src="./images/java_logo.png" alt="java">
+                                <p>Java</p>
+                            </div>
+                            <div class="card">
+                                <img src="./images/cshop_logo.png" alt="c#">
+                                <p>C#<br>Windows Forms</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="panel" id="web">
+                    <div class="card-title">WEB PROGRAMMING </div>
+                        <div class="card-sort4">
+                            <div class="card">
+                                <img src="./images/html_logo.png" alt="html">
+                                <p>HTML</p>
+                            </div>
+                                <div class="card">
+                                <img src="./images/css_logo.png" alt="css">
+                                <p>CSS</p>
+                            </div>
+                            <div class="card">
+                                <img src="./images/js_logo.png" alt="js">
+                                <p>JavaScript</p>
+                            </div>
+                            <div class="card">
+                                <img src="./images/react_logo.png" alt="react">
+                                <p>React</p>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="panel" id="tools">
+                        <div class="card-title">TOOLS</div>
+                        <div class="card-sort2">
+                            <div class="card second">
+                                <img src="./images/excel_logo.png" alt="excel">
+                                <p>Excel<br>컴퓨터 활용능력 2급</p>
+                            </div>
+                            <div class="card second">
+                                <img src="./images/vs_logo.png" alt="vs">
+                                <p>Visual Studio</p>
+                            </div>
+                        </div>
+                    </section>
+            </section>
+            <section id="projects" data-aos="fade-up">
+                <div class="section-title">PROJECTS</div>
+                <div class="project-content"> 
+                    <div class="project1">
+                        <img class="project-img" src="./images/project1.png" alt="project1">
+                        <div class="project-details">
+                            <div class="project-name">
+                                01. Toss Business Center Clone Coding
+                            </div>
+                            <div class="project-skills">HTML / CSS / JavaScript</div>
+                            <div class="project-description">
+                                토스 비즈니스 센터 웹사이트를 클론 코딩한 실습 프로젝트.<br>
+                                HTML, CSS, JavaScript를 활용하여 웹사이트의 레이아웃과 기능을 구현함.<br>
+                            </div>
+                            <button class="details-btn" data-modal="modal1">
+                                자세히 보기
+                            </button>
+                            <div id="modal1" class="modal">
+                                <div class="modal-page">
+                                    <h1>01. Toss Business Center Clone Coding 상세 정보</h1>
+                                    <p>[메인 페이지 이미지]</p>
+                                    <img class="modal-img" src="./images/project1.png" alt="project1">
+                                    <p>[사용 기술]</p>
+                                    <p>▶ HTML, CSS, JavaScript</p>
+                                    <p>[주요 기능]</p>
+                                    <p>
+                                        ▶ 토스 비즈니스 센터 웹사이트의 기능과 UI를 그대로 재현하였다.<br>
+                                        ▶ 반응형 웹 디자인을 적용하여 다양한 화면 크기에서도 최적화된 화면을 제공한다.<br>
+                                        ▶ 햄버거 버튼 열기, 닫기 기능과 메뉴 이동 기능을 구현하였다.
+                                    </p>
+                                    <button class="close-btn">닫기</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project2">
+                        <img class="project-img" src="./images/project2_main.png" alt="project2">
+                        <div class="project-details">
+                            <div class="project-name">
+                                02. ContentsLog
+                            </div>
+                            <div class="project-skills">C# / Windows Forms / SQL Server</div>
+                            <div class="project-description">
+                                평소 좋아하는 콘텐츠를 기록하고 관리할 수 있는 Windows Forms 프로그램.<br>
+                                감상한 콘텐츠를 기록하면 통계 및 분석을 통해 나의 취향을 알 수 있음.
+                            </div>
+                            <button class="details-btn" data-modal="modal2">
+                                자세히 보기
+                            </button>
+                            <div id="modal2" class="modal">
+                                <div class="modal-page">
+                                    <h1>02. ContentsLog 상세 정보</h1>
+                                    <p>[메인 페이지 이미지]</p>
+                                    <img class="modal-img" src="./images/project2_main.png" alt="project2">
+                                    <p>[사용 기술]</p>
+                                    <p>▶ C# / Windows Forms / SQL Server</p>
+                                    <p>[주요 기능]</p>
+                                    <p>
+                                        ▶ 각 카테고리별 콘텐츠 등록 개수와 최근 콘텐츠를 확인할 수 있다.<br>
+                                        ▶ SQL Server를 활용하여 데이터베이스를 구축하고, 연결하여 콘텐츠 데이터를 관리한다.<br>
+                                        ▶ 콘텐츠 등록, 내 기록 보기, 콘텐츠 검색, 나의 기록 통계로 이동할 수 있는 바로 가기 버튼이 배치되어 있다.<br>
+                                        ▶ 상단에 MenuStrip을 배치하여 메뉴를 통해 다른 화면으로 이동할 수 있다.<br>
+                                    </p>
+                                    <p>[나의 기록 통계 페이지 이미지]</p>
+                                    <img class="modal-img" src="./images/project2_statistics.png" alt="project2-statistics">
+                                    <p>[주요 기능]</p>
+                                    <p>
+                                        ▶ 지금까지 등록한 콘텐츠의 통계와 취향 분석 정보를 제공한다.<br>
+                                        ▶ 등록한 전체 콘텐츠 개수와 전체 콘텐츠의 평균 별점을 각각 패널에 표시한다.<br>
+                                        ▶ 전체 콘텐츠 개수에 대한 카테고리별 비율을 백분율(%)로 확인할 수 있다.<br>
+                                        ▶ 하단에 ReadOnly 속성을 가진 RichTextBox를 배치하여 콘텐츠 등록 개수, 가장 많이 기록한 분야, 평균 별점을 조합해 취향 분석 문구를 출력한다.<br>
+                                    </p>
+                                    <button class="close-btn">닫기</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project3">
+                        <img class="project-img" src="./images/project3_main.png" alt="project3">
+                        <div class="project-details">
+                            <div class="project-name">
+                                03. 민생-췤
+                            </div>
+                            <div class="project-skills">
+                                React / Vite
+                            </div>
+                            <div class="project-description">
+                                지역 소비쿠폰 가맹점 정보 서비스를 보여주는 프로젝트.<br>
+                                다양한 기능을 제공하여 사용자에게 편리한 경험을 제공함.
+                            </div>
+                            <button class="details-btn" data-modal="modal3">
+                                자세히 보기
+                            </button>
+                            <div id="modal3" class="modal">
+                                <div class="modal-page">
+                                    <h1>03. 민생-췤 상세 정보</h1>
+                                    <p>[메인 페이지 이미지]</p>
+                                    <img class="modal-img" src="./images/project3_main.png" alt="project3">
+                                    <p>[가맹점 게시물 작성 페이지 이미지]</p>
+                                    <img class="modal-img" src="./images/project3_write.png" alt="project3-write">
+                                    <p>[사용 기술]</p>
+                                    <p>React / Vite</p>
+                                    <p>[프로젝트 소개]</p>
+                                    <p>
+                                        민생-췤 프로젝트는 코로나19 이후 지역경제 활성화를 위해 시행된 지역 소비쿠폰과 관련하여, 지역 내 소비쿠폰 가맹점 정보를 제공하는 웹사이트이다.<br>
+                                        멋쟁이 사자처럼 13기 해커톤 팀 프로젝트로 진행되었으며, React와 Vite를 활용하여 개발하였다.<br><br>
+                                        담당 역할 → 프론트엔드 개발 담당<br><br>
+                                        GitHub → 기존 팀 프로젝트를 개인 GitHub 저장소로 옮겨 프론트엔드 테스트 및 연습용으로 관리하고 있다.<br>
+                                        <a href="https://github.com/krim05-bot/2521_Frontend-practice" target="_blank">GitHub 저장소 바로가기 [2521_Frontend-practice 저장소]</a>
+                                    </p>
+                                    <p>[주요 기능]</p>
+                                    <p>
+                                        ▶ 지역 소비쿠폰 가맹점 정보를 제공하는 웹사이트로, 사용자가 편리하게 가맹점 정보를 확인할 수 있다.<br>
+                                        ▶ React를 사용하여 동적인 UI를 구현한다.<br>
+                                        ▶ 가맹점 게시물 작성 페이지에서 새로운 가맹점을 등록할 수 있다.<br>
+                                        ▶ 메인 페이지에 6개의 가맹점 카드를 배치하고 이미지와 가맹점 이름 정보를 표시한다.<br>
+                                        ▶ 테스트용 가맹점 데이터 6개를 활용해 메인 페이지에 정보를 표시한다.
+                                    </p>
+                                    <button class="close-btn">닫기</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contact" data-aos="zoom-in">
+                <div class="section-title">CONTACT</div>
+                <div class="contact-content">
+                    <div class="contact-row">
+                        <img class="contact-img" src="./images/tel_logo.png" alt="tel"> 
+                        010-8835-3307
+                    </div>
+                    <div class="contact-row">
+                        <img class="contact-img" src="./images/email_logo.png" alt="email">
+                        rlarbfla050422@naver.com
+                    </div>
+                    <div class="contact-row">
+                        <img class="contact-img" src="./images/insta_logo.png" alt="insta">
+                        e0e1ei1
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer id="footer">
+            <p class="big">Kim Gyurim Portfolio</p>
+            <p class="small">© 2026 김규림. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: false
+        });
+    </script>
+</body>
+</html>
