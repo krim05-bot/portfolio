@@ -1,4 +1,3 @@
-
 const btn = document.querySelector('#mode');
 btn.addEventListener('click', () => {
     document.body.classList.toggle('dark');
